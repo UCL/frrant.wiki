@@ -1,4 +1,4 @@
-Introduction boxes are available for Antiquarians, Works and Books. They all work in the same way but are displayed in slightly different places. @ mentions are available to use in the intro boxes.
+Introduction boxes are available for Antiquarians, Works and Books. They all work in the same way but are displayed in slightly different places. @ mentions are available to use in the intro boxes. Introductions are not available for unknown works and books.
 
 The antiquarian introduction is only available on the antiquarian detail page, where it can be edited. You can find a shortened version of the work introduction on the antiquarian detail page if it exists for that work. The full version is on the work detail page, as are the full length book introductions. Both the work and book introductions can be edited from the work detail page and added if they do not yet exist.
 
