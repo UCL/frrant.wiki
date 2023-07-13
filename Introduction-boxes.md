@@ -5,5 +5,5 @@ The antiquarian introduction is only available on the antiquarian detail page, w
 To edit an introduction, go to the antiquarian or work detail page and create an editing lock. The page should refresh and you should see the option to "Edit Introduction" above the introduction box. Note that if the introduction does not already exist the button will say "Add Introduction". This will take you to a new page with a text editor. Make updates as you wish and hit "Save", you should be redirected to the work page you started on.
 
 
-## Footnotes
+## Footnotes (Upcoming feature)
 Footnotes can be added to introduction boxes and will automatically order themselves when one is added or removed. After inserting a footnote you will have to double click the superscript button if you wish to add more content on the same line that isn't superscripted, otherwise a return will provide you this functionality on the next line. It is advised you don't change the contents of the indicators as they will reorder themselves whenever a new note is added or removed
