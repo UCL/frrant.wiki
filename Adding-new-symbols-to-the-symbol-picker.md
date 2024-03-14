@@ -1,3 +1,5 @@
+This document assumes you have the relevant symbols in a .otf file in the static/fonts folder. If you need to add new custom icons, please read the [creating new font symbols](https://github.com/UCL/frrant/wiki/Creating-new-font-symbols) instructions
+
 Users with staff status can add new symbols to the symbol picker using the admin interface. If you have staff status, you'll see an Admin link in the top navigation menu:
 
 ![image](https://user-images.githubusercontent.com/5113832/172397735-f3317976-04a6-4aa4-8cbd-bcf8dbdd8472.png)
