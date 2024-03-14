@@ -1,11 +1,13 @@
 New font glyphs can be added to the site through the process of drawing the glyphs, creating an otf file and then adding that to the repository.
 
+
+## glyphr studio
 Previously, [glyphr studio](https://www.glyphrstudio.com/) has been used for this as it allows entering of custom unicode ranges and creating symbols that don't line up with the typical latin alphabet.
 
-## Creating the glyphs
-To repeat the process, first note how many new characters you will need to create and check in the db for what subrange of the [unicode private use areas](https://en.wikipedia.org/wiki/Private_Use_Areas) is available to you. Once you know what unicode you'll assign to your symbols, you can head the the [glyphr studio app](https://www.glyphrstudio.com/app)
 
-Click the dark header and navigate to the settings section. Here, you'll see options to add custom character ranges. The image below shows a range used in this project already. The basic latin range has been hidden and can be deleted as it wasn't applicable to this use case.
+To repeat the process, first note how many new characters you will need to create and [check in the db](https://www.ucl.ac.uk/history/frrant/admin/research/symbol/) for what subrange of the [unicode private use areas](https://en.wikipedia.org/wiki/Private_Use_Areas) is available to you. Once you know what unicode you'll assign to your symbols, you can head the the [glyphr studio app](https://www.glyphrstudio.com/app) and create a new project (unless you already have a project file and are editing preexisting glyphs). If this is the first time after fractions that symbols are being added, you can probably start from U+E043 as you will have a consistent range from that character.
+
+Navigate to the settings section by clicking the dark header named "overview". Here, you'll see options to add custom character ranges. The image below shows a range used in this project already. The basic latin range has been hidden and can be deleted as it wasn't applicable to this use case.
 <img width="829" alt="image" src="https://github.com/UCL/frrant/assets/72266023/a7520d89-9354-48cf-95ea-ffb12a0abc08">
 
 The menu on the side has a `Font` section which you can use to edit the font metadata - we set our font-family to Alphabetum to stick with the preferred font of this project.
