@@ -43,6 +43,12 @@ Explore using the tiles below or the links in the side menu
   <img width="300" alt="Introduction Boxes" src="https://github.com/UCL/frrant/assets/72266023/7952a9ee-d639-4915-886c-c1a192358328">  
   </a>
 </td>
+<td>
+  <a href="https://github.com/UCL/frrant/wiki/Public-&-Private-Commentaries">
+  <img width="300" alt="Public and Private Commentaries" src="https://github.com/UCL/frrant/assets/72266023/b33de83f-609a-4c14-b94c-cc032bb7dd76">  
+  </a>
+</td>
 </tr>
+
 
 </table>
