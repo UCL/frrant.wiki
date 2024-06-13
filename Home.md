@@ -48,6 +48,12 @@ Explore using the tiles below or the links in the side menu
   <img width="300" alt="Public and Private Commentaries" src="https://github.com/UCL/frrant/assets/72266023/b33de83f-609a-4c14-b94c-cc032bb7dd76">  
   </a>
 </td>
+<td>
+  <a href="https://github.com/UCL/frrant/wiki/Technical-docs">
+  <img width="300" alt="Technical docs" src="https://github.com/UCL/frrant/assets/72266023/f656b005-bc11-47b9-be3f-62faf548cb65">  
+  </a>
+</td>
+
 </tr>
 
 
