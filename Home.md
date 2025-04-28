@@ -55,6 +55,9 @@ Explore using the tiles below or the links in the side menu
 </td>
 
 </tr>
-
-
+<tr>
+  <td>
+    <a href="https://github.com/UCL/frrant/wiki/Search">Search</a>
+  </td>
+</tr>
 </table>
