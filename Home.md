@@ -57,7 +57,9 @@ Explore using the tiles below or the links in the side menu
 </tr>
 <tr>
   <td>
-    <a href="https://github.com/UCL/frrant/wiki/Search">Search</a>
+    <a href="https://github.com/UCL/frrant/wiki/Search">
+<img width="300" alt="Search" src="https://github.com/user-attachments/assets/d3dd2ce8-a20d-4c35-92b7-4b40f88e42ab" /></a>
+
   </td>
 </tr>
 </table>
